@@ -1,0 +1,114 @@
+.cart-page {
+  padding: 40px 8%;
+  min-height: 80vh;
+  background: #f8fafc;
+}
+
+.cart-page h1 {
+  color: #172554;
+  margin-bottom: 30px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 80px 10px;
+  color: #777;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.cart-item img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h3 {
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 12px 0;
+}
+
+.quantity button {
+  padding: 5px 12px;
+  cursor: pointer;
+  border: none;
+  background: #172554;
+  color: white;
+  border-radius: 4px;
+}
+
+.remove-btn {
+  border: none;
+  background: #dc2626;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-total {
+  margin-top: 30px;
+  text-align: right;
+}
+
+.cart-total h2 {
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.cart-total button {
+  padding: 13px 25px;
+  background: #f97316;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+  .cart-page {
+    padding: 25px 5%;
+  }
+
+  .cart-item {
+    flex-wrap: wrap;
+  }
+
+  .cart-item img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .cart-total {
+    text-align: center;
+  }
+
+}

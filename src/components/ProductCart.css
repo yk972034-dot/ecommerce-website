@@ -1,0 +1,12 @@
+.product-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-link img {
+  cursor: pointer;
+}
+
+.product-link h3 {
+  cursor: pointer;
+}
